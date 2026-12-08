@@ -141,12 +141,15 @@ button {
 .brand-logo {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .brand-icon {
   width: 44px;
   height: 44px;
+  flex-shrink: 0;
   background-color: var(--color-primary);
   border-radius: 12px;
   display: flex;
@@ -174,6 +177,7 @@ button {
   color: var(--color-primary);
   letter-spacing: -0.02em;
   line-height: 1.1;
+  white-space: nowrap;
 }
 
 .brand-subtitle {
@@ -182,13 +186,14 @@ button {
   color: var(--color-text-muted);
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 /* Nav Menu */
 .nav-menu {
   display: flex;
   align-items: center;
-  gap: 36px;
+  gap: 28px;
   list-style: none;
 }
 
@@ -198,6 +203,7 @@ button {
   font-weight: 600;
   color: var(--color-text-main);
   padding: 8px 0;
+  white-space: nowrap;
   transition: color 0.2s ease;
 }
 
