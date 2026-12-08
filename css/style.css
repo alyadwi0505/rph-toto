@@ -1489,12 +1489,46 @@ input[type="range"]::-webkit-slider-thumb:hover {
     font-size: 1rem;
   }
 
+  .hero-visual-wrapper {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .hero-main-card {
+    max-width: 100%;
+  }
+
+  .badge-circular {
+    width: 76px;
+    height: 76px;
+    top: 14px;
+    right: 14px;
+    padding: 6px;
+  }
+
+  .badge-tag {
+    font-size: 0.56rem;
+  }
+
+  .badge-label {
+    font-size: 0.72rem;
+  }
+
   .floating-subcard {
     position: relative;
     bottom: auto;
     left: auto;
     width: 100%;
-    margin-top: 16px;
+    max-width: 100%;
+    margin-top: 0;
+  }
+
+  .floating-subcard-img {
+    height: 180px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
   }
 
   .steps-grid {
