@@ -4,7 +4,7 @@
  */
 
 // Configuration
-const OFFICIAL_WA_NUMBER = "6281234567890"; // RPH TOTO WhatsApp contact
+const OFFICIAL_WA_NUMBER = "6281380327256"; // RPH TOTO WhatsApp contact
 
 document.addEventListener('DOMContentLoaded', () => {
   initHeaderScroll();
@@ -30,18 +30,33 @@ function initHeaderScroll() {
     }
 
     // ScrollSpy active link
-    let current = '';
-    sections.forEach(section => {
-      const sectionTop = section.offsetTop - 120;
-      const sectionHeight = section.offsetHeight;
-      if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
-        current = section.getAttribute('id');
-      }
-    });
+    let current = 'beranda';
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 10) {
+      current = 'kontak';
+    } else {
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        const sectionHeight = section.offsetHeight;
+        if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+          current = section.getAttribute('id');
+        }
+      });
+    }
+
+    const activeCatBtn = document.querySelector('.cat-btn.active');
+    const activeFilter = activeCatBtn ? activeCatBtn.getAttribute('data-filter') : 'all';
 
     navLinks.forEach(link => {
       link.classList.remove('active');
-      if (link.getAttribute('href') === `#${current}`) {
+      const href = link.getAttribute('href');
+      if (current === 'kategori' || current === 'kalkulator') {
+        const targetFilter = link.getAttribute('data-filter-target');
+        if (activeFilter === 'ekoran' && targetFilter === 'ekoran') {
+          link.classList.add('active');
+        } else if (activeFilter !== 'ekoran' && targetFilter === 'daging') {
+          link.classList.add('active');
+        }
+      } else if (href === `#${current}`) {
         link.classList.add('active');
       }
     });
@@ -272,10 +287,24 @@ function showToast(message) {
 }
 
 function initSmoothScroll() {
+  const navLinks = document.querySelectorAll('.nav-link');
+
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
       const targetId = this.getAttribute('href');
       if (targetId === '#') return;
+
+      const filterTarget = this.getAttribute('data-filter-target');
+      if (filterTarget) {
+        const filterBtn = document.querySelector(`.cat-btn[data-filter="${filterTarget}"]`);
+        if (filterBtn) filterBtn.click();
+      }
+
+      if (this.classList.contains('nav-link')) {
+        navLinks.forEach(link => link.classList.remove('active'));
+        this.classList.add('active');
+      }
+
       const targetElement = document.querySelector(targetId);
       if (targetElement) {
         e.preventDefault();

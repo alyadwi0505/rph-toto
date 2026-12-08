@@ -48,8 +48,8 @@
       <nav aria-label="Menu Utama">
         <ul class="nav-menu" id="navMenu">
           <li><a href="#beranda" class="nav-link active" id="navBeranda">Beranda</a></li>
-          <li><a href="#daging-kambing" class="nav-link" id="navDaging">Daging Kambing</a></li>
-          <li><a href="#kambing-ekoran" class="nav-link" id="navEkoran">Kambing Ekoran</a></li>
+          <li><a href="#kategori" class="nav-link" id="navDaging" data-filter-target="daging">Daging Kambing</a></li>
+          <li><a href="#kategori" class="nav-link" id="navEkoran" data-filter-target="ekoran">Kambing Ekoran</a></li>
           <li><a href="#tentang-kami" class="nav-link" id="navTentang">Tentang Kami</a></li>
           <li><a href="#kontak" class="nav-link" id="navKontak">Kontak</a></li>
         </ul>
@@ -57,7 +57,7 @@
 
       <!-- Action Button -->
       <div class="nav-action">
-        <a href="https://wa.me/6281234567890?text=Halo%20RPH%20TOTO,%20saya%20ingin%20tanya%20informasi%20harga%20dan%20ketersediaan%20daging/kambing." target="_blank" rel="noopener noreferrer" class="btn-header-wa" id="btnHeaderContact">
+        <a href="https://wa.me/6281380327256?text=Halo%20RPH%20TOTO,%20saya%20ingin%20tanya%20informasi%20harga%20dan%20ketersediaan%20daging/kambing." target="_blank" rel="noopener noreferrer" class="btn-header-wa" id="btnHeaderContact">
           <svg viewBox="0 0 24 24">
             <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
           </svg>
@@ -81,12 +81,12 @@
     <div class="container hero-grid">
       <!-- Left Column: Content -->
       <div class="hero-content">
-        <div class="hero-eyebrow">RPH TOTO · SEJAK TAHUN 2004</div>
+        <div class="hero-eyebrow">RPH TOTO · SEJAK 2004</div>
         <h1 class="hero-title">
           Kebutuhan Kambing Anda, <span class="highlight-italic">Lebih Mudah</span> di RPH TOTO
         </h1>
         <p class="hero-desc">
-          Menyediakan pilihan daging kambing dan kambing ekoran untuk berbagai kebutuhan. Lihat produk kami dan hubungi tim RPH TOTO untuk informasi harga serta ketersediaan.
+          Daging kambing segar harian dan kambing ekoran berkualitas.
         </p>
         <div class="hero-cta-group">
           <a href="#kategori" class="btn-primary-hero" id="btnHeroLihatProduk">
@@ -102,14 +102,6 @@
             </svg>
             <span>Pesan via WhatsApp</span>
           </button>
-        </div>
-        <div class="hero-note">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="12" cy="12" r="10"></circle>
-            <line x1="12" y1="16" x2="12" y2="12"></line>
-            <line x1="12" y1="8" x2="12.01" y2="8"></line>
-          </svg>
-          <span>Informasi produk dan pemesanan langsung melalui WhatsApp.</span>
         </div>
       </div>
 
@@ -142,20 +134,17 @@
   <section class="section-kategori" id="kategori">
     <div class="container">
       <div class="section-header-centered">
-        <span class="section-eyebrow">KATEGORI PRODUK</span>
+        <span class="section-eyebrow">PRODUK</span>
         <h2 class="section-title">Pilih Kebutuhan Anda</h2>
-        <p class="section-subtitle">
-          Dari daging segar harian potongan bersih hingga kambing ekoran sehat siap potong untuk kebutuhan harian, restoran, aqiqah, dan qurban.
-        </p>
       </div>
 
       <!-- Category Filter Tabs -->
       <div class="category-filter-bar">
-        <button class="cat-btn active" data-filter="all" id="filterAll">Semua Produk</button>
-        <button class="cat-btn" data-filter="daging" id="filterDaging">Daging Kambing Segar</button>
-        <button class="cat-btn" data-filter="ekoran" id="filterEkoran">Kambing Ekoran (Hidup)</button>
-        <button class="cat-btn" data-filter="aqiqah" id="filterAqiqah">Paket Aqiqah & Qurban</button>
-        <button class="cat-btn" data-filter="resto" id="filterResto">Suplai Restoran & Katering</button>
+        <button class="cat-btn active" data-filter="all" id="filterAll">Semua</button>
+        <button class="cat-btn" data-filter="daging" id="filterDaging">Daging Kambing</button>
+        <button class="cat-btn" data-filter="ekoran" id="filterEkoran">Kambing Ekoran</button>
+        <button class="cat-btn" data-filter="aqiqah" id="filterAqiqah">Aqiqah & Qurban</button>
+        <button class="cat-btn" data-filter="resto" id="filterResto">Resto & Katering</button>
       </div>
 
       <!-- Products Grid -->
@@ -171,11 +160,11 @@
             <span class="product-category-tag">Daging Kambing</span>
             <h3 class="product-title">Karkas Kambing Segar (Utuh)</h3>
             <div class="product-specs">
-              <span>⚖️ 10 - 20 kg/ekor</span>
-              <span>🥩 100% Halal Segar</span>
+              <span>10 - 20 kg/ekor</span>
+              <span>100% Halal Segar</span>
             </div>
             <p class="product-desc">
-              Karkas kambing muda pilihan dipotong harian. Bersih, higienis, tanpa jeroan atau dengan jeroan sesuai permintaan Anda.
+              Karkas kambing muda dipotong harian. Bersih dan higienis, dengan atau tanpa jeroan.
             </p>
             <div class="product-card-footer">
               <div class="product-price-box">
@@ -198,13 +187,13 @@
           </div>
           <div class="product-card-content">
             <span class="product-category-tag">Daging Potongan</span>
-            <h3 class="product-title">Daging Paha & Iga (Ribs) Premium</h3>
+            <h3 class="product-title">Daging Paha & Iga</h3>
             <div class="product-specs">
-              <span>🔪 Potongan Bersih</span>
-              <span>🔥 Lembut & Minim Bau</span>
+              <span>Potongan Bersih</span>
+              <span>Minim Bau</span>
             </div>
             <p class="product-desc">
-              Bagian paha empuk dan iga premium dengan marbling sempurna. Sangat cocok untuk sate premium, tongseng, tengkleng, dan iga bakar.
+              Bagian paha empuk dan iga pilihan untuk sate, tongseng, tengkleng, atau iga bakar.
             </p>
             <div class="product-card-footer">
               <div class="product-price-box">
@@ -228,11 +217,11 @@
             <span class="product-category-tag">Daging Siap Olah</span>
             <h3 class="product-title">Daging Dadu Sate & Gulai</h3>
             <div class="product-specs">
-              <span>🎯 Custom Ukuran Potong</span>
-              <span>⏱️ Hemat Waktu Masak</span>
+              <span>Custom Ukuran Potong</span>
+              <span>Hemat Waktu Masak</span>
             </div>
             <p class="product-desc">
-              Potongan daging kambing tanpa tulang dipotong dadu presisi sesuai pesanan. Praktis langsung tusuk untuk warung sate dan dapur katering.
+              Potongan dadu tanpa tulang sesuai ukuran pesanan untuk sate dan gulai.
             </p>
             <div class="product-card-footer">
               <div class="product-price-box">
@@ -257,11 +246,11 @@
             <span class="product-category-tag">Kambing Hidup</span>
             <h3 class="product-title">Kambing Jawa Randu (Ekoran)</h3>
             <div class="product-specs">
-              <span>⚖️ Bobot 22 - 38 kg</span>
-              <span>🩺 Sertifikasi Bebas PMK</span>
+              <span>Bobot 22 - 38 kg</span>
+              <span>Sertifikasi Bebas PMK</span>
             </div>
             <p class="product-desc">
-              Hewan sehat, aktif, nafsu makan baik, dan cukup umur syar'i untuk aqiqah atau qurban. Bisa pilih langsung di kandang transit RPH TOTO.
+              Kambing sehat, aktif, dan cukup umur syar'i untuk aqiqah atau qurban.
             </p>
             <div class="product-card-footer">
               <div class="product-price-box">
@@ -285,11 +274,11 @@
             <span class="product-category-tag">Kambing Grade Super</span>
             <h3 class="product-title">Kambing Boer / Etawa Super</h3>
             <div class="product-specs">
-              <span>⚖️ Bobot 35 - 55 kg</span>
-              <span>🏆 Daging Padat & Berisi</span>
+              <span>Bobot 35 - 55 kg</span>
+              <span>Daging Padat & Berisi</span>
             </div>
             <p class="product-desc">
-              Pilihan ras kambing unggul dengan persentase daging tinggi dan tulang proporsional. Sangat memuaskan untuk hajatan besar dan qurban istimewa.
+              Ras unggul berdaging padat, cocok untuk hajatan dan qurban.
             </p>
             <div class="product-card-footer">
               <div class="product-price-box">
@@ -314,11 +303,11 @@
             <span class="product-category-tag">Layanan Khusus</span>
             <h3 class="product-title">Paket Aqiqah Potong & Bersih</h3>
             <div class="product-specs">
-              <span>🕌 Sembelih Syar'i Halal</span>
-              <span>📦 Dipacking Rapi per Porsi</span>
+              <span>Sembelih Syar'i Halal</span>
+              <span>Dipacking Rapi per Porsi</span>
             </div>
             <p class="product-desc">
-              Termasuk kambing pilihan, biaya potong bersertifikat Juleha, pembersihan kulit & jeroan, serta cacah daging siap diantar ke rumah atau katering.
+              Termasuk kambing pilihan, sembelih syar'i, pembersihan, dan cacah siap masak.
             </p>
             <div class="product-card-footer">
               <div class="product-price-box">
@@ -345,8 +334,8 @@
       <div class="calc-card">
         <!-- Form Side -->
         <div class="calc-form-side">
-          <h2 class="calc-title">Kalkulator Estimasi Kebutuhan</h2>
-          <p class="calc-subtitle">Hitung estimasi bobot, harga, dan porsi masakan daging kambing Anda secara instan.</p>
+          <h2 class="calc-title">Kalkulator Estimasi</h2>
+          <p class="calc-subtitle">Hitung estimasi bobot, harga, dan porsi.</p>
 
           <div class="form-group">
             <label class="form-label" for="calcTipe">Jenis Pesanan</label>
@@ -383,7 +372,6 @@
         <div class="calc-summary-side">
           <div class="calc-summary-header">
             <h3>Rincian Estimasi Biaya</h3>
-            <p>Estimasi transparan tanpa biaya tersembunyi.</p>
           </div>
 
           <ul class="calc-breakdown-list">
@@ -401,7 +389,7 @@
             </li>
             <li class="calc-breakdown-item highlight">
               <span>Status Ketersediaan</span>
-              <span style="color: #68d391;">● Stok Siap Potong</span>
+              <span style="color: #68d391;">Stok Siap Potong</span>
             </li>
           </ul>
 
@@ -429,47 +417,65 @@
   <section class="section-features" id="tentang-kami">
     <div class="container">
       <div class="section-header-centered">
-        <span class="section-eyebrow">DEDIKASI & KEUNGGULAN</span>
+        <span class="section-eyebrow">KEUNGGULAN</span>
         <h2 class="section-title">Mengapa Memilih RPH TOTO?</h2>
-        <p class="section-subtitle">
-          Berpengalaman lebih dari 20 tahun dalam penyediaan daging kambing segar dan kambing ekoran dengan standar kebersihan tinggi dan tata cara syar'i.
-        </p>
       </div>
 
       <div class="features-grid">
         <!-- Feature 1 -->
         <div class="feature-box">
-          <div class="feature-icon-wrapper">🕌</div>
+          <div class="feature-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <path d="M9 12l2 2 4-4"></path>
+            </svg>
+          </div>
           <h3 class="feature-title">100% Halal & Syar'i</h3>
           <p class="feature-desc">
-            Penyembelihan dilakukan oleh juru sembelih halal (JULEHA) tersertifikasi dengan mengedepankan syariat Islam dan prinsip animal welfare.
+            Penyembelihan oleh juru sembelih halal (JULEHA) tersertifikasi sesuai syariat Islam.
           </p>
         </div>
 
         <!-- Feature 2 -->
         <div class="feature-box">
-          <div class="feature-icon-wrapper">🥩</div>
-          <h3 class="feature-title">Segar Harian (Bukan Beku)</h3>
+          <div class="feature-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </div>
+          <h3 class="feature-title">Segar Harian</h3>
           <p class="feature-desc">
-            Dipotong pada hari pengiriman. Daging merah cerah, bertekstur kenyal alami, dan memiliki aroma segar khas kambing muda yang nikmat.
+            Dipotong pada hari pengiriman, bukan daging beku.
           </p>
         </div>
 
         <!-- Feature 3 -->
         <div class="feature-box">
-          <div class="feature-icon-wrapper">🩺</div>
+          <div class="feature-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+            </svg>
+          </div>
           <h3 class="feature-title">Pemeriksaan Dokter Hewan</h3>
           <p class="feature-desc">
-            Pemeriksaan antemortem dan postmortem memastikan hewan bebas penyakit, aktif, sehat, dan aman dikonsumsi oleh keluarga Anda.
+            Pemeriksaan antemortem dan postmortem untuk memastikan hewan sehat.
           </p>
         </div>
 
         <!-- Feature 4 -->
         <div class="feature-box">
-          <div class="feature-icon-wrapper">🚚</div>
+          <div class="feature-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13"></rect>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+              <circle cx="5.5" cy="18.5" r="2.5"></circle>
+              <circle cx="18.5" cy="18.5" r="2.5"></circle>
+            </svg>
+          </div>
           <h3 class="feature-title">Pengiriman Tepat Waktu</h3>
           <p class="feature-desc">
-            Jaringan distribusi cepat untuk melayani katering, restoran sate, aqiqah, dan perorangan tepat waktu setiap subuh dan pagi hari.
+            Pengiriman subuh dan pagi untuk rumah tangga, katering, dan restoran.
           </p>
         </div>
       </div>
@@ -477,10 +483,10 @@
       <!-- Facility & Statistics Showcase -->
       <div class="heritage-showcase">
         <div class="heritage-content">
-          <span class="heritage-tag">Fasilitas Modern & Higienis</span>
-          <h3 class="heritage-title">Standar Pemotongan Modern untuk Kepuasan Maksimal</h3>
+          <span class="heritage-tag">Fasilitas Higienis</span>
+          <h3 class="heritage-title">Standar Pemotongan Modern</h3>
           <p class="heritage-desc">
-            RPH TOTO didukung fasilitas ruang potong berlantai antibakteri, meja stainless steel sanitasi, serta sistem rantai dingin untuk menjaga kesegaran daging kambing dari rumah potong hingga ke tangan Anda.
+            Ruang potong antibakteri, meja stainless steel, dan sistem rantai dingin untuk menjaga kesegaran daging.
           </p>
           <div class="stats-row">
             <div class="stat-item">
@@ -510,28 +516,27 @@
   <section class="section-steps">
     <div class="container">
       <div class="section-header-centered">
-        <span class="section-eyebrow">CARA MEMESAN</span>
-        <h2 class="section-title">Pemesanan Mudah & Cepat</h2>
-        <p class="section-subtitle">Hanya butuh 3 langkah praktis untuk mendapatkan daging atau kambing ekoran pilihan Anda.</p>
+        <span class="section-eyebrow">CARA PESAN</span>
+        <h2 class="section-title">3 Langkah Pemesanan</h2>
       </div>
 
       <div class="steps-grid">
         <div class="step-card">
           <div class="step-number">01</div>
-          <h3 class="step-title">Pilih Produk atau Bobot</h3>
-          <p class="step-desc">Tentukan jenis daging (karkas/potongan) atau bobot kambing ekoran yang Anda butuhkan melalui katalog atau kalkulator kami.</p>
+          <h3 class="step-title">Pilih Produk</h3>
+          <p class="step-desc">Tentukan jenis daging atau bobot kambing di katalog atau kalkulator.</p>
         </div>
 
         <div class="step-card">
           <div class="step-number">02</div>
-          <h3 class="step-title">Konfirmasi via WhatsApp</h3>
-          <p class="step-desc">Klik tombol WhatsApp. Tim kami akan langsung mengonfirmasi ketersediaan, foto hewan/daging, serta detail jam pengiriman.</p>
+          <h3 class="step-title">Konfirmasi WhatsApp</h3>
+          <p class="step-desc">Tim kami konfirmasi stok, foto produk, dan jadwal pengiriman.</p>
         </div>
 
         <div class="step-card">
           <div class="step-number">03</div>
-          <h3 class="step-title">Potong & Siap Diantar</h3>
-          <p class="step-desc">Daging dipotong segar sesuai pesanan, dikemas higienis, dan dikirim langsung ke lokasi Anda atau siap diambil di tempat.</p>
+          <h3 class="step-title">Potong & Antar</h3>
+          <p class="step-desc">Daging dipotong segar, dikemas higienis, dan dikirim ke lokasi Anda.</p>
         </div>
       </div>
     </div>
@@ -547,30 +552,41 @@
         <div class="contact-info-card">
           <span class="section-eyebrow">HUBUNGI KAMI</span>
           <h2 class="contact-card-title">Siap Melayani Kebutuhan Anda</h2>
-          <p class="contact-card-desc">
-            Silakan berkunjung langsung ke fasilitas kami atau hubungi tim customer service kami untuk konsultasi dan pemesanan.
-          </p>
 
           <ul class="contact-detail-list">
             <li class="contact-detail-item">
-              <div class="contact-icon-pill">📍</div>
+              <div class="contact-icon-pill">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
               <div class="contact-detail-text">
                 <h4>Alamat Fasilitas RPH</h4>
                 <p>Jl. Peternakan Raya No. 45, Sentra Pemotongan Hewan, Indonesia</p>
               </div>
             </li>
             <li class="contact-detail-item">
-              <div class="contact-icon-pill">💬</div>
+              <div class="contact-icon-pill">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+              </div>
               <div class="contact-detail-text">
                 <h4>WhatsApp Resmi</h4>
-                <p>+62 812-3456-7890 (Respon Cepat 24/7)</p>
+                <p>+62 813-8032-7256</p>
               </div>
             </li>
             <li class="contact-detail-item">
-              <div class="contact-icon-pill">⏰</div>
+              <div class="contact-icon-pill">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
               <div class="contact-detail-text">
                 <h4>Jam Operasional</h4>
-                <p>Buka Setiap Hari: 06:00 - 18:00 WIB (Pemotongan Subuh & Pagi)</p>
+                <p>Setiap Hari: 06.00 - 18.00 WIB</p>
               </div>
             </li>
           </ul>
@@ -578,8 +594,7 @@
 
         <!-- Quick Form Card -->
         <div class="quick-form-card">
-          <h3 style="font-size: 1.4rem; font-weight: 800; color: var(--color-primary); margin-bottom: 8px;">Kirim Pesan Pemesanan Cepat</h3>
-          <p style="font-size: 0.9rem; color: var(--color-text-muted); margin-bottom: 24px;">Isi formulir ini untuk langsung membuat draf pesanan resmi ke WhatsApp tim RPH TOTO.</p>
+          <h3 style="font-size: 1.4rem; font-weight: 800; color: var(--color-primary); margin-bottom: 24px;">Pesan Cepat via WhatsApp</h3>
 
           <form id="quickOrderForm" onsubmit="handleQuickFormSubmit(event)">
             <div class="form-row">
@@ -638,7 +653,7 @@
             </div>
           </div>
           <p class="footer-brand-desc">
-            Rumah Pemotongan Hewan Kambing & Domba terpercaya sejak 2004. Menyediakan daging segar harian berkualitas dan hewan kurban/aqiqah sesuai syariah Islam.
+            Rumah Pemotongan Hewan Kambing & Domba sejak 2004.
           </p>
         </div>
 
@@ -676,8 +691,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; 2004 - 2026 RPH TOTO. Seluruh hak cipta dilindungi undang-undang.</p>
-        <p>Dirancang presisi sesuai desain Figma RPH TOTO.</p>
+        <p>&copy; 2004 - 2026 RPH TOTO.</p>
       </div>
     </div>
   </footer>
@@ -685,7 +699,7 @@
   <!-- ==========================================================================
        Floating WhatsApp Button
        ========================================================================== -->
-  <a href="https://wa.me/6281234567890?text=Halo%20RPH%20TOTO,%20saya%20ingin%20tanya%20informasi%20harga%20dan%20ketersediaan." target="_blank" rel="noopener noreferrer" class="floating-wa-btn" id="floatingWABtn" aria-label="Chat WhatsApp RPH TOTO">
+  <a href="https://wa.me/6281380327256?text=Halo%20RPH%20TOTO,%20saya%20ingin%20tanya%20informasi%20harga%20dan%20ketersediaan." target="_blank" rel="noopener noreferrer" class="floating-wa-btn" id="floatingWABtn" aria-label="Chat WhatsApp RPH TOTO">
     <svg viewBox="0 0 24 24">
       <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
     </svg>
