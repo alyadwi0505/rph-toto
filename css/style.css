@@ -441,46 +441,35 @@ button {
   transform: scale(1.03);
 }
 
-/* Circular Badge: PRODUK Segar & Terpilih */
+/* Badge Top-Right: Produk Segar & Terpilih */
 .badge-circular {
   position: absolute;
-  top: 24px;
-  right: 24px;
-  width: 96px;
-  height: 96px;
+  top: 16px;
+  right: 16px;
   background: linear-gradient(135deg, #c46944 0%, #ad5430 100%);
   color: #ffffff;
-  border-radius: 50%;
-  display: flex;
-  flex-direction: column;
+  border-radius: var(--radius-pill);
+  display: inline-flex;
   align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 10px;
-  box-shadow: 0 8px 24px rgba(196, 105, 68, 0.45);
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  animation: gentlePulse 4s infinite ease-in-out;
+  gap: 8px;
+  padding: 8px 16px;
+  box-shadow: 0 8px 20px rgba(196, 105, 68, 0.35);
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
   z-index: 2;
 }
 
-@keyframes gentlePulse {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.04); }
-}
-
 .badge-tag {
-  font-size: 0.64rem;
-  letter-spacing: 0.12em;
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   font-weight: 700;
   opacity: 0.9;
 }
 
 .badge-label {
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 800;
-  line-height: 1.15;
-  margin-top: 2px;
+  line-height: 1.2;
 }
 
 /* Sub-card: Kambing ekoran pilihan */
@@ -1499,19 +1488,18 @@ input[type="range"]::-webkit-slider-thumb:hover {
   }
 
   .badge-circular {
-    width: 76px;
-    height: 76px;
-    top: 14px;
-    right: 14px;
-    padding: 6px;
+    top: 12px;
+    right: 12px;
+    padding: 6px 12px;
+    gap: 6px;
   }
 
   .badge-tag {
-    font-size: 0.56rem;
+    font-size: 0.58rem;
   }
 
   .badge-label {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
   }
 
   .floating-subcard {
